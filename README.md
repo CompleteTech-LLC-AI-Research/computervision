@@ -1,3 +1,5 @@
+![Royal blue outlined eye with a gold pupil inside four camera viewfinder corner brackets on a pale background](docs/images/banner.png)
+
 # computervision
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22885537.svg)](https://doi.org/10.5281/zenodo.22885537)
 My first project in Lean, using Google Antigravity as part of my learning in computer vision.
