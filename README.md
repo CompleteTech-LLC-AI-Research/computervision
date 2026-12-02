@@ -1,3 +1,12 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="computervision by CompleteTech LLC" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+> [!NOTE]
+> **Fork of [vukimlien4706-cpu/computervision](https://github.com/vukimlien4706-cpu/computervision)**, kept by CompleteTech LLC. The upstream README follows unchanged; the upstream license applies.
+
 ![Royal blue outlined eye with a gold pupil inside four camera viewfinder corner brackets on a pale background](docs/images/banner.png)
 
 # computervision
@@ -16,3 +25,21 @@ EMVA 1288's specification website: https://www.emva.org/standards-technology/emv
 Installation is as simple as cloning the repo using git, so I will not instruct people again like the others.
 Lean is designed for stable version control, and since only the standard libraries are used here, there is no need to install anything else.
 Lean's website: https://lean-lang.org/
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
